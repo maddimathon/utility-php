@@ -2,7 +2,7 @@
 'use strict';
 // @ts-check
 /*
- * @package @maddimathon/template-npm-library
+ * @package @maddimathon/utility-php
  * @author Maddi Mathon (www.maddimathon.com)
  * 
  * @license MIT
@@ -109,8 +109,8 @@ export class Build extends BuildStage {
                 /(<!--README_INSTALL-->).*?(<!--\/README_INSTALL-->)/gs,
                 '$1\n' + escRegExpReplace( [
                     '```bash',
-                    // 'npm i -D @maddimathon/template-npm-library@' + this.pkg.version,
-                    'npm i -D github:maddimathon/template-npm-library#' + this.pkg.version,
+                    // 'npm i -D @maddimathon/utility-php@' + this.pkg.version,
+                    'npm i -D github:maddimathon/utility-php#' + this.pkg.version,
                     '```',
                 ].join( '\n' ) ) + '\n$2'
             );

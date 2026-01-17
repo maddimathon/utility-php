@@ -6,13 +6,12 @@
  * @import { Config, Stage } from "@maddimathon/build-utilities"
  */
 
-import * as typeDoc from "typedoc";
-
 import {
     BuildStage,
 } from '@maddimathon/build-utilities';
 
 import { Build } from './classes/Build.js';
+// import { Document } from './classes/Document.js';
 
 const _defaults = {
     build: BuildStage.prototype.ARGS_DEFAULT,
@@ -23,15 +22,15 @@ const _defaults = {
  */
 const config = {
 
-    title: 'NPM Library Template',
-    launchYear: '2025',
+    title: 'Utility PHP',
+    launchYear: '2026',
 
     stages: {
 
         build: [
             Build,
             {
-
+                document: false,
                 minimize: false,
 
                 /**
@@ -48,6 +47,8 @@ const config = {
                         yaml: undefined,
                     };
                 },
+
+                test: false,
             },
         ],
 
@@ -56,32 +57,35 @@ const config = {
             files: {
 
                 src: [
-                    'scss',
+                    'php',
                 ],
             },
+
+            scss: false,
+            ts: false,
         },
 
-        document: {
+        document: false,
+        // document: [ Document, {
 
-            entryPoints: [
-                // 'src/ts/index.ts',
-                'src/ts/classes/index.ts',
-                'src/ts/functions/index.ts',
-                'src/ts/types/index.ts',
-            ],
+        //     entryPoints: [
+        //         'src/ts/index.ts',
+        //     ],
 
-            typeDoc: {
+        //     typeDoc: {
 
-                categorizeByGroup: false,
+        //         categorizeByGroup: false,
 
-                projectDocuments: [
-                    'README.md',
-                    // 'CHANGELOG.md',
-                    // 'LICENSE.md',
-                    'src/docs/*.md',
-                ],
-            },
-        },
+        //         out: 'docs_typedoc',
+
+        //         projectDocuments: [
+        //             // 'README.md',
+        //             // 'CHANGELOG.md',
+        //             // 'LICENSE.md',
+        //             // 'src/docs/*.md',
+        //         ],
+        //     },
+        // } ],
 
         release: {
 
@@ -96,7 +100,7 @@ const config = {
             ),
         },
 
-        test: true,
+        test: false,
     },
 };
 
