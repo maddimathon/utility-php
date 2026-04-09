@@ -33,7 +33,7 @@ function array_flatten( array $arr ): array {
     foreach ( $arr as $key => $value ) {
 
         if ( \is_array( $value ) ) {
-            $return = \array_merge( $return, array_flatten( $value ) );
+            $return = \array_replace( $return, array_flatten( $value ) );
         } else {
             $return[ $key ] = $value;
         }
