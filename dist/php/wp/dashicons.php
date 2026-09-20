@@ -2,8 +2,8 @@
 /**
  * Utilities for the WordPress dashicons.
  *
- * @package @maddimathon/utility-php@0.1.0-alpha.draft
- * @since 0.1.0-alpha.draft
+ * @package @maddimathon/utility-php@0.1.0-beta
+ * @since 0.1.0-beta
  */
 
 namespace MM_Utils\WP;

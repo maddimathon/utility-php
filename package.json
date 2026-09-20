@@ -1,6 +1,6 @@
 {
     "name": "@maddimathon/utility-php",
-    "version": "0.1.0-alpha",
+    "version": "0.1.0-beta",
 
     "author": "Maddi Mathon (www.maddimathon.com)",
     "description": "A template for building npm packages published on GitHub with typescript, versioning, basic compile scripts, and template setup script.",

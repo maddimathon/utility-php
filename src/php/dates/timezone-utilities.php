@@ -1,7 +1,7 @@
 <?php
 /**
  * @package @maddimathon/utility-php@___CURRENT_VERSION___
- * @since ___PKG_VERSION___
+ * @since 0.1.0-beta
  */
 
 namespace MM_Utils;
@@ -16,7 +16,7 @@ require_once __DIR__ . '/../init.php';
  * @param string $tz_abbr  Abbreviation (from formatting).
  * @param string $tz_id    PHP timezone ID.
  *
- * @since ___PKG_VERSION___
+ * @since 0.1.0-beta
  */
 function timezone_abbreviation_to_name(
     string $tz_abbr,

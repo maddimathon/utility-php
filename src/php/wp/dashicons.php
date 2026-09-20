@@ -3,7 +3,7 @@
  * Utilities for the WordPress dashicons.
  *
  * @package @maddimathon/utility-php@___CURRENT_VERSION___
- * @since ___PKG_VERSION___
+ * @since 0.1.0-beta
  */
 
 namespace MM_Utils\WP;

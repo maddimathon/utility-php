@@ -6,7 +6,7 @@ children:
 ---
 
 <!--README_HEADER-->
-# Utility PHP @ 0.1.0-alpha.draft
+# Utility PHP @ 0.1.0-beta
 <!--/README_HEADER-->
 
 <!--README_DESC-->
@@ -28,7 +28,7 @@ or
 
 <!--README_INSTALL-->
 ```bash
-npm i -D github:maddimathon/utility-php#1.3.1+tmpl
+npm i -D github:maddimathon/utility-php#0.1.0-beta
 ```
 <!--/README_INSTALL-->
 

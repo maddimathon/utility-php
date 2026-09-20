@@ -2,8 +2,8 @@
 /**
  * Defines timezone utilities to use with WordPress.
  *
- * @package @maddimathon/utility-php@0.1.0-alpha.draft
- * @since 0.1.0-alpha.draft
+ * @package @maddimathon/utility-php@0.1.0-beta
+ * @since 0.1.0-beta
  */
 
 namespace MM_Utils\WP;
@@ -19,7 +19,7 @@ require_once __DIR__ . '../../dates/timezone-utilities.php';
  * @param string $tz_abbr  Abbreviation (from formatting).
  * @param string $tz_id    PHP timezone ID.
  *
- * @since 0.1.0-alpha.draft
+ * @since 0.1.0-beta
  */
 function timezone_abbreviation_to_name(
     string $tz_abbr,

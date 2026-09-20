@@ -19,6 +19,21 @@ and this project adheres to
 <!--CHANGELOG_NEW-->
 
 
+## **0.1.0-beta** — 2026-09-20
+
+First release. Super basic.
+
+Includes:
+- arrays_are_equivolent()
+- array_flatten()
+- join_ultimate()
+- slugify()
+- timezone_abbreviation_to_name()
+- WP functions:
+    - get_dashicon_css()
+    - timezone_abbreviation_to_name()
+
+
 ## **1.3.1+tmpl** — 2026-01-16
 
 Updated dependencies & tidied.
