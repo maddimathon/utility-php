@@ -2,7 +2,7 @@
 /**
  * Utility functions for dealing with arrays.
  *
- * @package @maddimathon/utility-php@0.1.0-beta
+ * @package @maddimathon/utility-php@0.1.0
  * @since 0.1.0-beta
  */
 

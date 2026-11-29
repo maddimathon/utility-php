@@ -6,12 +6,11 @@ children:
 ---
 
 <!--README_HEADER-->
-# Utility PHP @ 0.1.0-beta
+# Utility PHP @ 0.1.0
 <!--/README_HEADER-->
 
 <!--README_DESC-->
-A template for building npm packages published on GitHub with typescript,
-versioning, basic compile scripts, and template setup script.
+Utilities for PHP available through npm.
 <!--/README_DESC-->
 
 
@@ -28,7 +27,7 @@ or
 
 <!--README_INSTALL-->
 ```bash
-npm i -D github:maddimathon/utility-php#0.1.0-beta
+npm i -D github:maddimathon/utility-php#0.1.0
 ```
 <!--/README_INSTALL-->
 

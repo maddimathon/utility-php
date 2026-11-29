@@ -2,7 +2,7 @@
 /**
  * Defines critical constants and functions to be available in all files.
  *
- * @package @maddimathon/utility-php@0.1.0-beta
+ * @package @maddimathon/utility-php@0.1.0
  * @since 0.1.0-beta
  */
 

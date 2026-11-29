@@ -66,39 +66,19 @@ const config = {
         },
 
         document: false,
-        // document: [ Document, {
 
-        //     entryPoints: [
-        //         'src/ts/index.ts',
-        //     ],
+        // release: {
 
-        //     typeDoc: {
-
-        //         categorizeByGroup: false,
-
-        //         out: 'docs_typedoc',
-
-        //         projectDocuments: [
-        //             // 'README.md',
-        //             // 'CHANGELOG.md',
-        //             // 'LICENSE.md',
-        //             // 'src/docs/*.md',
-        //         ],
-        //     },
-        // } ],
-
-        release: {
-
-            /**
-             * @param {Stage}    _stage
-             * @param {string[]} _defaultPaths
-             * 
-             * @return {string[]}
-             */
-            commit: ( _stage, _defaultPaths = [] ) => _defaultPaths.filter(
-                _path => _path.match( /(^\s*|\.\/)dist(\/|\s*$)/gi ) === null
-            ),
-        },
+        //     /**
+        //      * @param {Stage}    _stage
+        //      * @param {string[]|Stage.Args.Release.Commit} _args
+        //      * 
+        //      * @return {string[]}
+        //      */
+        //     commit: ( _stage, _args ) => _defaultPaths.filter(
+        //         _path => _path.match( /(^\s*|\.\/)dist(\/|\s*$)/gi ) === null
+        //     ),
+        // },
 
         test: false,
     },

@@ -19,6 +19,11 @@ and this project adheres to
 <!--CHANGELOG_NEW-->
 
 
+## **0.1.0** — 2026-11-28
+
+Upgraded to full release.
+
+
 ## **0.1.0-beta** — 2026-09-20
 
 First release. Super basic.
